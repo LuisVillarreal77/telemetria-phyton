@@ -1,0 +1,17 @@
+
+======== REPORTE DE TELEMETRIA ==========
+
+Cantidad de registros: 10
+
+---------TEMPERATURA--------
+Promedio: 28.02 °C
+Máxima: 32.60 °C
+Mínima: 24.80 °C
+
+---------HUMEDAD-----------
+Promedio: 58.40 %
+Máxima: 75.00 %
+Mínima: 35.00 %
+
+=========================================
+ 
